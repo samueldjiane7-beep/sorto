@@ -1,0 +1,16 @@
+{
+  "name": "Sorto · sorties autour d'Aix et Marseille",
+  "short_name": "Sorto",
+  "description": "Trouve quoi faire autour d'Aix-en-Provence et Marseille, seul ou avec tes potes.",
+  "lang": "fr",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#FFFFFF",
+  "theme_color": "#FF7A2F",
+  "icons": [
+    {"src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any maskable"},
+    {"src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable"}
+  ]
+}

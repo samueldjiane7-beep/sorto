@@ -1,0 +1,6 @@
+Sorto - mise en ligne gratuite avec Netlify Drop
+1. Dézippe ce dossier sur ton ordinateur.
+2. Va sur https://app.netlify.com/drop (crée un compte gratuit si besoin).
+3. Glisse-dépose le dossier "sorto" entier dans la page.
+4. Netlify te donne un lien public (tu peux le renommer, ex. sorto.netlify.app).
+Hors de Claude, la carte affiche automatiquement les vraies tuiles OpenStreetMap.

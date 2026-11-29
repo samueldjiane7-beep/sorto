@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sorto · sorties autour d'Aix et Marseille</title>
+<meta name="description" content="Trouve quoi faire autour d'Aix-en-Provence et Marseille, seul ou avec tes potes : calanques, expos, rooftops, sport.">
+<meta name="theme-color" content="#FF7A2F">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" type="image/png" href="icons/favicon-64.png">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Sorto">
+<!-- Aperçu des liens partagés (WhatsApp, iMessage…) : une fois le site en ligne, remplacer « ./ » par l'adresse complète, ex. https://sorto.fr/ -->
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Sorto">
+<meta property="og:title" content="Sorto · on sort où ?">
+<meta property="og:description" content="Calanques, expos, rooftops, sport : les sorties autour d'Aix et Marseille, à organiser avec tes potes.">
+<meta property="og:image" content="./photos/vieux-port.jpg">
+<meta property="og:locale" content="fr_FR">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="lib.css">
+<link rel="stylesheet" href="app.css">
+</head>
+<body>
+<div id="app">
+ <nav id="side" aria-label="Navigation principale"></nav>
+ <main id="view"></main>
+ <div id="mapWrap"><div id="map" aria-label="Carte des sorties"></div><div id="mapUI"></div></div>
+ <section id="page" aria-live="polite"></section>
+ <nav id="tabbar" aria-label="Navigation principale"></nav>
+</div>
+<div id="ob"></div>
+<div id="sheet"></div>
+<div id="story"></div>
+<div id="toast" aria-live="polite"></div>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet.markercluster/1.5.3/leaflet.markercluster.js"></script>
+<script src="lib-qrcode.min.js"></script>
+<script src="europe.js"></script>
+<script src="geo.js"></script>
+<script src="data.js"></script>
+<script src="photos.js"></script>
+<script src="desc.js"></script>
+<script src="art.js"></script>
+<script src="core.js"></script>
+<script src="views1.js"></script>
+<script src="views2.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
