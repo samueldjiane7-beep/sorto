@@ -185,7 +185,7 @@ function splitExp(o){const ms=Object.keys(o.rsvp).filter(m=>o.rsvp[m]!=='n');con
 function gmapsUrl(a){return `https://www.google.com/maps/dir/?api=1&destination=${a.lat},${a.lng}&travelmode=transit`}
 function cmUrl(a){return `https://citymapper.com/directions?endcoord=${a.lat}%2C${a.lng}&endname=${encodeURIComponent(a.name)}&endaddress=${encodeURIComponent(a.addr)}`}
 /* Adresse publique de Sorto. Sur Netlify (ou tout vrai domaine), on prend l'adresse du site ; dans l'aperçu Claude, l'adresse de partage de l'artefact. */
-const SITE_URL='https://claude.ai/artifact/NVc6J22qa5KqhoDZaqtRTR';
+const SITE_URL='https://samueldjiane7-beep.github.io/sorto/';
 function appBase(){try{const h=location.hostname;if(/^https?:$/.test(location.protocol)&&h&&!/claude|anthropic|usercontent|^localhost$|^127\.|^0\.0\.0\.0$/.test(h))return location.origin+location.pathname}catch(e){}return SITE_URL}
 function appLink(hash){const b=appBase();return hash&&b!==SITE_URL?b+'#'+hash:b}
 function shortLink(u){return u.replace(/^https?:\/\//,'')}
