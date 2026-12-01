@@ -184,6 +184,13 @@ function splitExp(o){const ms=Object.keys(o.rsvp).filter(m=>o.rsvp[m]!=='n');con
 /* Itinéraires et liens de partage */
 function gmapsUrl(a){return `https://www.google.com/maps/dir/?api=1&destination=${a.lat},${a.lng}&travelmode=transit`}
 function cmUrl(a){return `https://citymapper.com/directions?endcoord=${a.lat}%2C${a.lng}&endname=${encodeURIComponent(a.name)}&endaddress=${encodeURIComponent(a.addr)}`}
+
+/* Contraste lisible (WCAG AA 4,5:1) : couleur de texte adaptée à un fond donné */
+function _lum(h){h=h.replace('#','');if(h.length===3)h=h.split('').map(x=>x+x).join('');const c=[0,2,4].map(i=>parseInt(h.substr(i,2),16)/255).map(x=>x<=.03928?x/12.92:Math.pow((x+.055)/1.055,2.4));return .2126*c[0]+.7152*c[1]+.0722*c[2]}
+function _cr(a,b){const x=_lum(a),y=_lum(b);return (Math.max(x,y)+.05)/(Math.min(x,y)+.05)}
+function _mix(h,t,k){h=h.replace('#','');t=t.replace('#','');const r=[0,2,4].map(i=>Math.round(parseInt(h.substr(i,2),16)*(1-k)+parseInt(t.substr(i,2),16)*k));return '#'+r.map(v=>v.toString(16).padStart(2,'0')).join('')}
+function inkOn(col,bg){bg=bg||(typeof isDark==='function'&&isDark()?'#121C2E':'#FFFFFF');const to=_lum(bg)>.4?'#000000':'#FFFFFF';let c=col;for(let k=0;k<=1&&_cr(c,bg)<4.6;k+=.05)c=_mix(col,to,k);return c}
+function textOn(bg){return _cr('#FFFFFF',bg)>=_cr('#0B1220',bg)?'#FFFFFF':'#0B1220'}
 /* Adresse publique de Sorto. Sur Netlify (ou tout vrai domaine), on prend l'adresse du site ; dans l'aperçu Claude, l'adresse de partage de l'artefact. */
 const SITE_URL='https://samueldjiane7-beep.github.io/sorto/';
 function appBase(){try{const h=location.hostname;if(/^https?:$/.test(location.protocol)&&h&&!/claude|anthropic|usercontent|^localhost$|^127\.|^0\.0\.0\.0$/.test(h))return location.origin+location.pathname}catch(e){}return SITE_URL}
