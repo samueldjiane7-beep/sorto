@@ -418,3 +418,4 @@ body.dk .rsvp button.on.y,body.dk .rsvp button.on.n,body.dk .rsvp button.on.p{co
 .pill.soon{background:var(--soft2);color:var(--blueInk);font-size:11.5px}
 .bdg.lock{opacity:1;color:var(--mute)}.bdg.lock .md{opacity:.55}
 .statg b{color:var(--sunInk)}
+#sheet{z-index:110}
